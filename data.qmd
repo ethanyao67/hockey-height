@@ -1,0 +1,27 @@
+---
+title: "Data and Methods"
+format:
+  html:
+    toc: true
+---
+
+## Data source
+
+This project uses a hockey player dataset packaged in the provided archive. The focus is on player height and position information, which were used to compare the main position groups.
+
+## How the data was prepared
+
+The analysis followed a simple workflow:
+
+- cleaned the position labels into three main groups: Defense, Forward, and Goalie
+- filtered out records that did not fit one of these groups
+- calculated average and median height for each group
+- visualized the results using a histogram, boxplot, and bar chart
+
+## Summary table
+
+| Position group | Players | Average height | Median height |
+| --- | ---: | ---: | ---: |
+| Defense | 30,064 | 184.0 cm | 183.0 cm |
+| Forward | 54,023 | 181.0 cm | 180.0 cm |
+| Goalie | 5 | 179.0 cm | 178.0 cm |

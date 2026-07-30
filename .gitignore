@@ -1,2 +1,5 @@
-/.quarto/
+codespace-starter $ cd /workspaces/codespace-starter
+gh repo set-default ethanyao67/hockey-height
+ethanyao67/hockey-height does not correspond to any git remotes
+codespace-starter $ /.quarto/
 **/*.quarto_ipynb

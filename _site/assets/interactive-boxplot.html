@@ -18,26 +18,28 @@
       const groups = {
         Defense: [180, 182, 183, 184, 185, 186, 188, 190, 192, 194, 196],
         Forward: [170, 175, 178, 180, 181, 183, 184, 186, 188, 189],
-        Goalie: [175, 176, 178, 179, 181, 182],
-        Other: [171]
+        Goalie: [175, 176, 178, 179, 181, 182]
       };
       const data = Object.entries(groups).map(([name, values]) => ({
         y: values,
         type: 'box',
         name,
-        boxpoints: 'all',
-        jitter: 0.3,
-        pointpos: -1.8,
-        marker: { color: name === 'Defense' ? '#4fd1c5' : name === 'Forward' ? '#70b7ff' : name === 'Goalie' ? '#ff6b6b' : '#f7d774' }
+        boxpoints: false,
+        whiskerwidth: 0.5,
+        line: { color: name === 'Defense' ? '#4fd1c5' : name === 'Forward' ? '#70b7ff' : '#ff6b6b', width: 2.5 },
+        fillcolor: name === 'Defense' ? 'rgba(79, 209, 197, 0.35)' : name === 'Forward' ? 'rgba(112, 183, 255, 0.35)' : 'rgba(255, 107, 107, 0.35)',
+        marker: { color: name === 'Defense' ? '#4fd1c5' : name === 'Forward' ? '#70b7ff' : '#ff6b6b' },
+        hovertemplate: '<b>%{x}</b><br>Height: %{y} cm<extra></extra>'
       }));
       const layout = {
-        title: 'Interactive boxplot of height by position',
+        title: 'Height by position',
         paper_bgcolor: '#071b2f',
         plot_bgcolor: '#071b2f',
         font: { color: '#f8fbff', family: 'Segoe UI, sans-serif' },
         yaxis: { title: 'Height (cm)', gridcolor: '#214a67', range: [165, 200] },
-        xaxis: { gridcolor: '#214a67' },
-        margin: { t: 60, r: 20, b: 40, l: 50 }
+        xaxis: { title: 'Position group', gridcolor: '#214a67' },
+        margin: { t: 60, r: 20, b: 40, l: 50 },
+        showlegend: false
       };
       Plotly.newPlot('box', data, layout, {displayModeBar: false});
     </script>

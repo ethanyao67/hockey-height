@@ -10,6 +10,12 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: analysis.qmd
+        text: Analysis
+      - href: data.qmd
+        text: Data and Methods
+      - href: conclusion.qmd
+        text: Conclusion
 
 format:
   html:

@@ -1,0 +1,22 @@
+---
+title: "Analysis"
+format:
+  html:
+    toc: true
+---
+
+## How height differs by position
+
+The main pattern in the dataset is straightforward: position group matters. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample.
+
+### Height by position
+
+This boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.
+
+<iframe src="assets/interactive-boxplot.html" width="100%" height="560" style="border:none; border-radius:16px;"></iframe>
+
+### Average-height comparison
+
+This chart highlights the average height for each group in a direct side-by-side view.
+
+<iframe src="assets/interactive-chart.html" width="100%" height="560" style="border:none; border-radius:16px;"></iframe>

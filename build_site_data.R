@@ -38,9 +38,10 @@ players <- players %>%
       PRIMARY_POS %in% c("C", "LW", "RW", "W", "F", "L", "R", "LF", "RF") ~ "Forward",
       PRIMARY_POS %in% c("D", "LD", "RD", "DD") ~ "Defense",
       PRIMARY_POS %in% c("G", "GK", "GOALIE") ~ "Goalie",
-      TRUE ~ "Other"
+      TRUE ~ NA_character_
     )
-  )
+  ) %>%
+  filter(!is.na(position_group))
 
 summary_tbl <- players %>%
   group_by(position_group) %>%
@@ -77,7 +78,7 @@ hist_plot <- ggplot(hist_data, aes(x = height_cm)) +
 box_plot <- ggplot(players, aes(x = position_group, y = height_cm, fill = position_group)) +
   geom_boxplot(alpha = 0.9, outlier.alpha = 0.4, width = 0.6) +
   geom_jitter(width = 0.12, alpha = 0.05, color = "#f8fbff") +
-  scale_fill_manual(values = c("Defense" = "#4fd1c5", "Forward" = "#70b7ff", "Goalie" = "#ff6b6b", "Other" = "#f7d774")) +
+  scale_fill_manual(values = c("Defense" = "#4fd1c5", "Forward" = "#70b7ff", "Goalie" = "#ff6b6b")) +
   labs(
     title = "Height by position group",
     x = "Position group",

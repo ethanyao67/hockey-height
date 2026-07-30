@@ -1,16 +1,72 @@
 [
   {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Data and Methods",
+    "section": "",
+    "text": "This project uses a hockey player dataset packaged in the provided archive. The focus is on player height and position information, which were used to compare the main position groups."
+  },
+  {
+    "objectID": "data.html#data-source",
+    "href": "data.html#data-source",
+    "title": "Data and Methods",
+    "section": "",
+    "text": "This project uses a hockey player dataset packaged in the provided archive. The focus is on player height and position information, which were used to compare the main position groups."
+  },
+  {
+    "objectID": "data.html#how-the-data-was-prepared",
+    "href": "data.html#how-the-data-was-prepared",
+    "title": "Data and Methods",
+    "section": "How the data was prepared",
+    "text": "How the data was prepared\nThe analysis followed a simple workflow:\n\ncleaned the position labels into three main groups: Defense, Forward, and Goalie\nfiltered out records that did not fit one of these groups\ncalculated average and median height for each group\nvisualized the results using a histogram, boxplot, and bar chart"
+  },
+  {
+    "objectID": "data.html#summary-table",
+    "href": "data.html#summary-table",
+    "title": "Data and Methods",
+    "section": "Summary table",
+    "text": "Summary table\n\n\n\nPosition group\nPlayers\nAverage height\nMedian height\n\n\n\n\nDefense\n30,064\n184.0 cm\n183.0 cm\n\n\nForward\n54,023\n181.0 cm\n180.0 cm\n\n\nGoalie\n5\n179.0 cm\n178.0 cm"
+  },
+  {
+    "objectID": "conclusion.html",
+    "href": "conclusion.html",
+    "title": "Conclusion",
+    "section": "",
+    "text": "The data support a clear conclusion: height varies by position in a recognizable way. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThese differences are useful because height can influence style of play, reach, and matchup fit. Even though the overall distribution is centered around 180 cm, the position groups still show meaningful differences.\n\n\n\n\nDefensemen have the highest average height.\nForwards fall just below defensemen on average.\nGoalies are the shortest group in the sample.\nMost players cluster near the 180 cm range."
+  },
+  {
+    "objectID": "conclusion.html#final-takeaway",
+    "href": "conclusion.html#final-takeaway",
+    "title": "Conclusion",
+    "section": "",
+    "text": "The data support a clear conclusion: height varies by position in a recognizable way. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThese differences are useful because height can influence style of play, reach, and matchup fit. Even though the overall distribution is centered around 180 cm, the position groups still show meaningful differences.\n\n\n\n\nDefensemen have the highest average height.\nForwards fall just below defensemen on average.\nGoalies are the shortest group in the sample.\nMost players cluster near the 180 cm range."
+  },
+  {
+    "objectID": "analysis.html",
+    "href": "analysis.html",
+    "title": "Analysis",
+    "section": "",
+    "text": "The main pattern in the dataset is straightforward: position group matters. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample.\n\n\nThis boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.\n\n\n\n\n\nThis chart highlights the average height for each group in a direct side-by-side view."
+  },
+  {
+    "objectID": "analysis.html#how-height-differs-by-position",
+    "href": "analysis.html#how-height-differs-by-position",
+    "title": "Analysis",
+    "section": "",
+    "text": "The main pattern in the dataset is straightforward: position group matters. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample.\n\n\nThis boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.\n\n\n\n\n\nThis chart highlights the average height for each group in a direct side-by-side view."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "NHL Height and Position Study",
     "section": "",
-    "text": "This project uses a hockey player dataset from the provided archive to explore how height varies by position. The charts below were created from the data itself, and the summary table uses one row per player so the results are easier to read.\n\n\nHeight can influence a player’s style, reach, and matchup profile. In hockey, that matters for faceoffs, defensive positioning, and the ability to cover space in transition. The data show that most players fall near 180 cm, with defensemen slightly taller on average than forwards.\n\n\n\n\nMost players are clustered near the 180 cm range.\nDefensemen are the tallest group on average.\nForwards make up the largest share of players in the dataset.\nGoalies appear as a smaller and more specialized group.\n\n\n\n\nThe histogram below shows how often different height bands appear in the dataset. Hover over the chart to inspect the bars more closely.\n\n\n\n\n\nThis interactive boxplot compares the spread of heights across position groups and makes the center and range of each group easier to read.\n\n\n\n\n\nThis interactive chart gives a quick visual comparison of average height across the main position groups.\n\n\n\n\n\nThe table below summarizes the dataset in a clean, easy-to-scan format. Counts reflect unique players rather than repeated league-season rows.\n\n\n\nPosition group\nPlayers\nAverage height\nMedian height\n\n\n\n\nDefense\n30,064\n184.0 cm\n183.0 cm\n\n\nForward\n54,023\n181.0 cm\n180.0 cm\n\n\nGoalie\n5\n179.0 cm\n178.0 cm\n\n\nOther\n1\n171.0 cm\n171.0 cm\n\n\n\n\n\n\nThe dataset suggests that hockey rewards a wide range of body types, but the numbers still show a recognizable pattern. Players cluster around the 180 cm range, with defenders slightly taller than forwards. That makes the distribution feel both broad and structured at the same time, which fits how hockey combines athleticism, strategy, and specialized roles.\nThese charts make the story visible in a way that raw numbers alone cannot. The histogram shows the overall shape of the population, while the boxplot highlights how the position groups differ in spread and center.\n\n\n\n\n\n\nNote\n\n\n\nData source: This project uses a Kaggle-based hockey player dataset packaged in the provided archive. The archive does not include an exact publication date, so I am treating it as a 2024-era Kaggle-style reference dataset for this project."
+    "text": "This project asks one clear question: do hockey players in different positions have different average heights? The answer is yes. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThe histogram below shows the overall spread of player heights and where most values are concentrated.\n\n\n\n\n\nHeight can shape a player’s role, reach, and style of play. In hockey, that can influence defensive coverage, puck battles, and how players match up against one another.\n\n\n\nUse the navigation above to move between the main sections:\n\nAnalysis for the charts and comparison visuals\nData and Methods for the dataset description and summary table\nConclusion for the final takeaway"
   },
   {
-    "objectID": "index.html#a-quick-look-at-the-shape-of-hockey-players",
-    "href": "index.html#a-quick-look-at-the-shape-of-hockey-players",
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
     "title": "NHL Height and Position Study",
     "section": "",
-    "text": "This project uses a hockey player dataset from the provided archive to explore how height varies by position. The charts below were created from the data itself, and the summary table uses one row per player so the results are easier to read.\n\n\nHeight can influence a player’s style, reach, and matchup profile. In hockey, that matters for faceoffs, defensive positioning, and the ability to cover space in transition. The data show that most players fall near 180 cm, with defensemen slightly taller on average than forwards.\n\n\n\n\nMost players are clustered near the 180 cm range.\nDefensemen are the tallest group on average.\nForwards make up the largest share of players in the dataset.\nGoalies appear as a smaller and more specialized group.\n\n\n\n\nThe histogram below shows how often different height bands appear in the dataset. Hover over the chart to inspect the bars more closely.\n\n\n\n\n\nThis interactive boxplot compares the spread of heights across position groups and makes the center and range of each group easier to read.\n\n\n\n\n\nThis interactive chart gives a quick visual comparison of average height across the main position groups.\n\n\n\n\n\nThe table below summarizes the dataset in a clean, easy-to-scan format. Counts reflect unique players rather than repeated league-season rows.\n\n\n\nPosition group\nPlayers\nAverage height\nMedian height\n\n\n\n\nDefense\n30,064\n184.0 cm\n183.0 cm\n\n\nForward\n54,023\n181.0 cm\n180.0 cm\n\n\nGoalie\n5\n179.0 cm\n178.0 cm\n\n\nOther\n1\n171.0 cm\n171.0 cm\n\n\n\n\n\n\nThe dataset suggests that hockey rewards a wide range of body types, but the numbers still show a recognizable pattern. Players cluster around the 180 cm range, with defenders slightly taller than forwards. That makes the distribution feel both broad and structured at the same time, which fits how hockey combines athleticism, strategy, and specialized roles.\nThese charts make the story visible in a way that raw numbers alone cannot. The histogram shows the overall shape of the population, while the boxplot highlights how the position groups differ in spread and center.\n\n\n\n\n\n\nNote\n\n\n\nData source: This project uses a Kaggle-based hockey player dataset packaged in the provided archive. The archive does not include an exact publication date, so I am treating it as a 2024-era Kaggle-style reference dataset for this project."
+    "text": "This project asks one clear question: do hockey players in different positions have different average heights? The answer is yes. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThe histogram below shows the overall spread of player heights and where most values are concentrated.\n\n\n\n\n\nHeight can shape a player’s role, reach, and style of play. In hockey, that can influence defensive coverage, puck battles, and how players match up against one another.\n\n\n\nUse the navigation above to move between the main sections:\n\nAnalysis for the charts and comparison visuals\nData and Methods for the dataset description and summary table\nConclusion for the final takeaway"
   }
 ]

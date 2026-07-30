@@ -1,0 +1,14 @@
+{
+  "index.qmd": {
+    "index.html": "7dfe318d"
+  },
+  "analysis.qmd": {
+    "analysis.html": "94a7ee40"
+  },
+  "conclusion.qmd": {
+    "conclusion.html": "82ab84f1"
+  },
+  "data.qmd": {
+    "data.html": "05ee5039"
+  }
+}

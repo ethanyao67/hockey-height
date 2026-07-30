@@ -2,22 +2,34 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: linear-gradient(135deg, #071b2f 0%, #0f3b5c 45%, #0f172a 100%);
   color: #f8fbff;
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
 main {
-  max-width: 1200px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 1.25rem 1.4rem 3rem;
+  padding: 2rem 1.6rem 3.2rem;
 }
 
 h1, h2, h3 {
   color: #ffffff;
   font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+  padding-bottom: 0.4rem;
 }
 
 p, li {
-  font-size: 1.04rem;
+  font-size: 1.03rem;
 }
 
 img {
@@ -33,12 +45,23 @@ figure img {
   max-width: 100%;
 }
 
-.callout-note {
-  background: rgba(255,255,255,0.09);
-  border-left: 4px solid #4fd1c5;
-  padding: 1rem 1.1rem;
-  margin: 1.4rem 0;
-  border-radius: 0 12px 12px 0;
+.callout-note,
+div.callout-note {
+  background: rgba(7, 27, 47, 0.95) !important;
+  color: #f8fbff !important;
+  border: 1px solid rgba(255,255,255,0.14) !important;
+  border-left: 4px solid #4fd1c5 !important;
+  padding: 1rem 1.15rem;
+  margin: 1.6rem 0 0.4rem;
+  border-radius: 0 14px 14px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.callout-note p,
+div.callout-note p,
+.callout-note li,
+div.callout-note li {
+  color: #f8fbff !important;
 }
 
 table,
@@ -79,7 +102,7 @@ table,
 iframe {
   background: #0f2236;
   border: 0;
-  margin-top: 0.6rem;
+  margin: 0.8rem 0 1.3rem;
   border-radius: 16px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
 }

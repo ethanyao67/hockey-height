@@ -1,29 +1,101 @@
-[
-  {
-    "position_group": "Defense",
-    "count": 30064,
-    "mean_height": 183.6,
-    "median_height": 183,
-    "sd_height": 5.8
-  },
-  {
-    "position_group": "Forward",
-    "count": 54023,
-    "mean_height": 181.1,
-    "median_height": 180,
-    "sd_height": 5.8
-  },
-  {
-    "position_group": "Goalie",
-    "count": 5,
-    "mean_height": 179.4,
-    "median_height": 178,
-    "sd_height": 4.7
-  },
-  {
-    "position_group": "Other",
-    "count": 1,
-    "mean_height": 171,
-    "median_height": 171
-  }
-]
+{
+  "summary": [
+    {
+      "position": "Defense",
+      "count": 30064,
+      "mean": 183.6,
+      "median": 183.0,
+      "std": 5.8
+    },
+    {
+      "position": "Forward",
+      "count": 54023,
+      "mean": 181.1,
+      "median": 180.0,
+      "std": 5.8
+    },
+    {
+      "position": "Goalie",
+      "count": 5,
+      "mean": 179.4,
+      "median": 178.0,
+      "std": 4.7
+    }
+  ],
+  "histogram": [
+    {
+      "bin": "150-159 cm",
+      "count": 31
+    },
+    {
+      "bin": "160-169 cm",
+      "count": 1078
+    },
+    {
+      "bin": "170-179 cm",
+      "count": 25600
+    },
+    {
+      "bin": "180-189 cm",
+      "count": 48304
+    },
+    {
+      "bin": "190-199 cm",
+      "count": 8920
+    },
+    {
+      "bin": "200-209 cm",
+      "count": 158
+    }
+  ],
+  "records": [
+    {
+      "height": 183.0,
+      "position": "Forward"
+    },
+    {
+      "height": 183.0,
+      "position": "Forward"
+    },
+    {
+      "height": 185.0,
+      "position": "Forward"
+    },
+    {
+      "height": 173.0,
+      "position": "Forward"
+    },
+    {
+      "height": 180.0,
+      "position": "Forward"
+    },
+    {
+      "height": 178.0,
+      "position": "Forward"
+    },
+    {
+      "height": 173.0,
+      "position": "Forward"
+    },
+    {
+      "height": 193.0,
+      "position": "Forward"
+    },
+    {
+      "height": 178.0,
+      "position": "Forward"
+    },
+    {
+      "height": 183.0,
+      "position": "Forward"
+    },
+    {
+      "height": 180.0,
+      "position": "Forward"
+    },
+    {
+      "height": 180.0,
+      "position": "Forward"
+    }
+  ]
+}

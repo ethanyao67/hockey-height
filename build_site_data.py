@@ -12,7 +12,7 @@ JSON_PATH = ROOT / "nhl_player_data.json"
 HISTOGRAM_PATH = ROOT / "assets" / "histogram.svg"
 
 
-def normalize_position(pos: str) -> str:
+def normalize_position(pos: str) -> str | None:
     value = (pos or "").strip().upper()
     if value in {"C", "LW", "RW", "W", "F", "L", "R", "LF", "RF"}:
         return "Forward"
@@ -20,7 +20,7 @@ def normalize_position(pos: str) -> str:
         return "Defense"
     if value in {"G", "GK", "GOALIE"}:
         return "Goalie"
-    return "Other"
+    return None
 
 
 def build_svg(histogram: list[dict], title: str) -> str:
@@ -77,10 +77,11 @@ def main() -> None:
     for row in players.values():
         try:
             height = float(row.get("HEIGHT_CM", ""))
-            if math.isfinite(height):
+            position = normalize_position(row.get("PRIMARY_POS", ""))
+            if math.isfinite(height) and position is not None:
                 records.append({
                     "height": height,
-                    "position": normalize_position(row.get("PRIMARY_POS", "")),
+                    "position": position,
                 })
         except Exception:
             continue
