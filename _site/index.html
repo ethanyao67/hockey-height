@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-81e2e0829cbd98249897b488a13756c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7ee132498c61da618cb63d6ce2648d66.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -101,6 +101,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Analysis</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./model.html"> 
+<span class="menu-text">Model</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./data.html"> 
 <span class="menu-text">Data and Methods</span></a>
   </li>  
@@ -157,12 +161,13 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>This project asks one clear question: do hockey players in different positions have different average heights? The answer is yes. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this dataset.</p>
+<p>This project asks a predictive question: how much do player characteristics help explain differences in height among NHL players? The answer is that position is associated with meaningful height differences, and a richer multivariable model using thousands of players and more than 10 covariates shows that weight, draft status, and other variables also matter.</p>
 <section id="featured-visualization" class="level3">
 <h3 class="anchored" data-anchor-id="featured-visualization">Featured visualization</h3>
 <p>The histogram below shows the overall spread of player heights and where most values are concentrated.</p>
-<iframe src="assets/interactive-histogram.html" width="100%" height="560" style="border:none; border-radius:16px;">
+<iframe src="assets/interactive-histogram.html" width="100%" height="560" style="border:none; border-radius:16px; max-width:100%;">
 </iframe>
+<p>This histogram shows how player heights are distributed across the sample, with the outcome measured in centimeters. The main covariate of interest is position group, and the figure helps show where most players fall in the overall height distribution while setting up the broader question of whether position is associated with height differences.</p>
 </section>
 <section id="why-this-matters" class="level3">
 <h3 class="anchored" data-anchor-id="why-this-matters">Why this matters</h3>
@@ -173,6 +178,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Use the navigation above to move between the main sections:</p>
 <ul>
 <li><a href="./analysis.html">Analysis</a> for the charts and comparison visuals</li>
+<li><a href="./model.html">Model</a> for the regression-style model, covariates, outcomes, and confidence intervals</li>
 <li><a href="./data.html">Data and Methods</a> for the dataset description and summary table</li>
 <li><a href="./conclusion.html">Conclusion</a> for the final takeaway</li>
 </ul>

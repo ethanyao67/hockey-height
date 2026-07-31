@@ -7,7 +7,7 @@ format:
 
 ## Data source
 
-This project uses a hockey player dataset packaged in the provided archive. The focus is on player height and position information, which were used to compare the main position groups.
+This project uses a hockey player dataset packaged in the provided archive. The archive contains more than 100,000 player-dimension rows and more than 400,000 season-level rows, giving enough information to fit a multivariable statistical model with thousands of observations and more than 10 variables.
 
 ## How the data was prepared
 

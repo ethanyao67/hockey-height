@@ -1,5 +1,15 @@
-codespace-starter $ cd /workspaces/codespace-starter
-gh repo set-default ethanyao67/hockey-height
-ethanyao67/hockey-height does not correspond to any git remotes
-codespace-starter $ /.quarto/
+# Quarto build artifacts
+/.quarto/
 **/*.quarto_ipynb
+
+# Site output
+/_site/
+
+# Local data artifacts
+*.zip
+*.csv
+*.json
+
+# Editor / OS files
+.DS_Store
+.vscode/

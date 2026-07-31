@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-81e2e0829cbd98249897b488a13756c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7ee132498c61da618cb63d6ce2648d66.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -101,6 +101,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Analysis</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./model.html"> 
+<span class="menu-text">Model</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./data.html"> 
 <span class="menu-text">Data and Methods</span></a>
   </li>  
@@ -156,18 +160,20 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="how-height-differs-by-position" class="level2">
 <h2 class="anchored" data-anchor-id="how-height-differs-by-position">How height differs by position</h2>
-<p>The main pattern in the dataset is straightforward: position group matters. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample.</p>
+<p>The main pattern in the dataset is straightforward: position group matters for explaining height differences. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample. The site also extends this into a multivariable model using thousands of players and more than 10 covariates rather than relying on a single simple comparison.</p>
 <section id="height-by-position" class="level3">
 <h3 class="anchored" data-anchor-id="height-by-position">Height by position</h3>
 <p>This boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.</p>
-<iframe src="assets/interactive-boxplot.html" width="100%" height="560" style="border:none; border-radius:16px;">
+<iframe src="assets/interactive-boxplot.html" width="100%" height="560" style="border:none; border-radius:16px; max-width:100%;">
 </iframe>
+<p>This figure shows the full height distribution within each position group, using centimeters as the unit of measurement. The outcome is height, the covariate is position group, and the comparison is framed around the spread of the data rather than a single summary estimate.</p>
 </section>
 <section id="average-height-comparison" class="level3">
 <h3 class="anchored" data-anchor-id="average-height-comparison">Average-height comparison</h3>
 <p>This chart highlights the average height for each group in a direct side-by-side view.</p>
-<iframe src="assets/interactive-chart.html" width="100%" height="560" style="border:none; border-radius:16px;">
+<iframe src="assets/interactive-chart.html" width="100%" height="560" style="border:none; border-radius:16px; max-width:100%;">
 </iframe>
+<p>This bar chart shows the mean height for each position group in centimeters. The covariate is position group and the outcome is average player height, with the comparison highlighting the size of the group differences and the overall pattern of association.</p>
 
 
 </section>

@@ -12,6 +12,8 @@ website:
         text: Home
       - href: analysis.qmd
         text: Analysis
+      - href: model.qmd
+        text: Model
       - href: data.qmd
         text: Data and Methods
       - href: conclusion.qmd

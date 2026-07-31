@@ -7,13 +7,15 @@ format:
 
 ## Overview
 
-This project asks one clear question: do hockey players in different positions have different average heights? The answer is yes. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this dataset.
+This project asks a predictive question: how much do player characteristics help explain differences in height among NHL players? The answer is that position is associated with meaningful height differences, and a richer multivariable model using thousands of players and more than 10 covariates shows that weight, draft status, and other variables also matter.
 
 ### Featured visualization
 
 The histogram below shows the overall spread of player heights and where most values are concentrated.
 
-<iframe src="assets/interactive-histogram.html" width="100%" height="560" style="border:none; border-radius:16px;"></iframe>
+<iframe src="assets/interactive-histogram.html" width="100%" height="560" style="border:none; border-radius:16px; max-width:100%;"></iframe>
+
+This histogram shows how player heights are distributed across the sample, with the outcome measured in centimeters. The main covariate of interest is position group, and the figure helps show where most players fall in the overall height distribution while setting up the broader question of whether position is associated with height differences.
 
 ### Why this matters
 
@@ -24,6 +26,7 @@ Height can shape a player’s role, reach, and style of play. In hockey, that ca
 Use the navigation above to move between the main sections:
 
 - [Analysis](analysis.qmd) for the charts and comparison visuals
+- [Model](model.qmd) for the regression-style model, covariates, outcomes, and confidence intervals
 - [Data and Methods](data.qmd) for the dataset description and summary table
 - [Conclusion](conclusion.qmd) for the final takeaway
 

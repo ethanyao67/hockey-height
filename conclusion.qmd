@@ -7,7 +7,7 @@ format:
 
 ## Final takeaway
 
-The data support a clear conclusion: height varies by position in a recognizable way. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.
+The data support a clear conclusion: height varies by position in a recognizable way, and position is a useful predictor of height differences in this sample. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.
 
 ### Why the pattern matters
 

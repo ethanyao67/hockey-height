@@ -4,14 +4,14 @@
     "href": "data.html",
     "title": "Data and Methods",
     "section": "",
-    "text": "This project uses a hockey player dataset packaged in the provided archive. The focus is on player height and position information, which were used to compare the main position groups."
+    "text": "This project uses a hockey player dataset packaged in the provided archive. The archive contains more than 100,000 player-dimension rows and more than 400,000 season-level rows, giving enough information to fit a multivariable statistical model with thousands of observations and more than 10 variables."
   },
   {
     "objectID": "data.html#data-source",
     "href": "data.html#data-source",
     "title": "Data and Methods",
     "section": "",
-    "text": "This project uses a hockey player dataset packaged in the provided archive. The focus is on player height and position information, which were used to compare the main position groups."
+    "text": "This project uses a hockey player dataset packaged in the provided archive. The archive contains more than 100,000 player-dimension rows and more than 400,000 season-level rows, giving enough information to fit a multivariable statistical model with thousands of observations and more than 10 variables."
   },
   {
     "objectID": "data.html#how-the-data-was-prepared",
@@ -28,45 +28,80 @@
     "text": "Summary table\n\n\n\nPosition group\nPlayers\nAverage height\nMedian height\n\n\n\n\nDefense\n30,064\n184.0 cm\n183.0 cm\n\n\nForward\n54,023\n181.0 cm\n180.0 cm\n\n\nGoalie\n5\n179.0 cm\n178.0 cm"
   },
   {
-    "objectID": "conclusion.html",
-    "href": "conclusion.html",
-    "title": "Conclusion",
-    "section": "",
-    "text": "The data support a clear conclusion: height varies by position in a recognizable way. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThese differences are useful because height can influence style of play, reach, and matchup fit. Even though the overall distribution is centered around 180 cm, the position groups still show meaningful differences.\n\n\n\n\nDefensemen have the highest average height.\nForwards fall just below defensemen on average.\nGoalies are the shortest group in the sample.\nMost players cluster near the 180 cm range."
-  },
-  {
-    "objectID": "conclusion.html#final-takeaway",
-    "href": "conclusion.html#final-takeaway",
-    "title": "Conclusion",
-    "section": "",
-    "text": "The data support a clear conclusion: height varies by position in a recognizable way. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThese differences are useful because height can influence style of play, reach, and matchup fit. Even though the overall distribution is centered around 180 cm, the position groups still show meaningful differences.\n\n\n\n\nDefensemen have the highest average height.\nForwards fall just below defensemen on average.\nGoalies are the shortest group in the sample.\nMost players cluster near the 180 cm range."
-  },
-  {
     "objectID": "analysis.html",
     "href": "analysis.html",
     "title": "Analysis",
     "section": "",
-    "text": "The main pattern in the dataset is straightforward: position group matters. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample.\n\n\nThis boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.\n\n\n\n\n\nThis chart highlights the average height for each group in a direct side-by-side view."
+    "text": "The main pattern in the dataset is straightforward: position group matters for explaining height differences. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample. The site also extends this into a multivariable model using thousands of players and more than 10 covariates rather than relying on a single simple comparison.\n\n\nThis boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.\n\n\nThis figure shows the full height distribution within each position group, using centimeters as the unit of measurement. The outcome is height, the covariate is position group, and the comparison is framed around the spread of the data rather than a single summary estimate.\n\n\n\nThis chart highlights the average height for each group in a direct side-by-side view.\n\n\nThis bar chart shows the mean height for each position group in centimeters. The covariate is position group and the outcome is average player height, with the comparison highlighting the size of the group differences and the overall pattern of association."
   },
   {
     "objectID": "analysis.html#how-height-differs-by-position",
     "href": "analysis.html#how-height-differs-by-position",
     "title": "Analysis",
     "section": "",
-    "text": "The main pattern in the dataset is straightforward: position group matters. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample.\n\n\nThis boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.\n\n\n\n\n\nThis chart highlights the average height for each group in a direct side-by-side view."
+    "text": "The main pattern in the dataset is straightforward: position group matters for explaining height differences. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this sample. The site also extends this into a multivariable model using thousands of players and more than 10 covariates rather than relying on a single simple comparison.\n\n\nThis boxplot shows the spread of heights for each position group and makes it easier to compare their ranges and centers.\n\n\nThis figure shows the full height distribution within each position group, using centimeters as the unit of measurement. The outcome is height, the covariate is position group, and the comparison is framed around the spread of the data rather than a single summary estimate.\n\n\n\nThis chart highlights the average height for each group in a direct side-by-side view.\n\n\nThis bar chart shows the mean height for each position group in centimeters. The covariate is position group and the outcome is average player height, with the comparison highlighting the size of the group differences and the overall pattern of association."
+  },
+  {
+    "objectID": "conclusion.html",
+    "href": "conclusion.html",
+    "title": "Conclusion",
+    "section": "",
+    "text": "The data support a clear conclusion: height varies by position in a recognizable way, and position is a useful predictor of height differences in this sample. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThese differences are useful because height can influence style of play, reach, and matchup fit. Even though the overall distribution is centered around 180 cm, the position groups still show meaningful differences.\n\n\n\n\nDefensemen have the highest average height.\nForwards fall just below defensemen on average.\nGoalies are the shortest group in the sample.\nMost players cluster near the 180 cm range."
+  },
+  {
+    "objectID": "conclusion.html#final-takeaway",
+    "href": "conclusion.html#final-takeaway",
+    "title": "Conclusion",
+    "section": "",
+    "text": "The data support a clear conclusion: height varies by position in a recognizable way, and position is a useful predictor of height differences in this sample. Defensemen tend to be the tallest group, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThese differences are useful because height can influence style of play, reach, and matchup fit. Even though the overall distribution is centered around 180 cm, the position groups still show meaningful differences.\n\n\n\n\nDefensemen have the highest average height.\nForwards fall just below defensemen on average.\nGoalies are the shortest group in the sample.\nMost players cluster near the 180 cm range."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "NHL Height and Position Study",
     "section": "",
-    "text": "This project asks one clear question: do hockey players in different positions have different average heights? The answer is yes. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThe histogram below shows the overall spread of player heights and where most values are concentrated.\n\n\n\n\n\nHeight can shape a player’s role, reach, and style of play. In hockey, that can influence defensive coverage, puck battles, and how players match up against one another.\n\n\n\nUse the navigation above to move between the main sections:\n\nAnalysis for the charts and comparison visuals\nData and Methods for the dataset description and summary table\nConclusion for the final takeaway"
+    "text": "This project asks a predictive question: how much do player characteristics help explain differences in height among NHL players? The answer is that position is associated with meaningful height differences, and a richer multivariable model using thousands of players and more than 10 covariates shows that weight, draft status, and other variables also matter.\n\n\nThe histogram below shows the overall spread of player heights and where most values are concentrated.\n\n\nThis histogram shows how player heights are distributed across the sample, with the outcome measured in centimeters. The main covariate of interest is position group, and the figure helps show where most players fall in the overall height distribution while setting up the broader question of whether position is associated with height differences.\n\n\n\nHeight can shape a player’s role, reach, and style of play. In hockey, that can influence defensive coverage, puck battles, and how players match up against one another.\n\n\n\nUse the navigation above to move between the main sections:\n\nAnalysis for the charts and comparison visuals\nModel for the regression-style model, covariates, outcomes, and confidence intervals\nData and Methods for the dataset description and summary table\nConclusion for the final takeaway"
   },
   {
     "objectID": "index.html#overview",
     "href": "index.html#overview",
     "title": "NHL Height and Position Study",
     "section": "",
-    "text": "This project asks one clear question: do hockey players in different positions have different average heights? The answer is yes. Defensemen are tallest on average, forwards are slightly shorter, and goalies are the shortest group in this dataset.\n\n\nThe histogram below shows the overall spread of player heights and where most values are concentrated.\n\n\n\n\n\nHeight can shape a player’s role, reach, and style of play. In hockey, that can influence defensive coverage, puck battles, and how players match up against one another.\n\n\n\nUse the navigation above to move between the main sections:\n\nAnalysis for the charts and comparison visuals\nData and Methods for the dataset description and summary table\nConclusion for the final takeaway"
+    "text": "This project asks a predictive question: how much do player characteristics help explain differences in height among NHL players? The answer is that position is associated with meaningful height differences, and a richer multivariable model using thousands of players and more than 10 covariates shows that weight, draft status, and other variables also matter.\n\n\nThe histogram below shows the overall spread of player heights and where most values are concentrated.\n\n\nThis histogram shows how player heights are distributed across the sample, with the outcome measured in centimeters. The main covariate of interest is position group, and the figure helps show where most players fall in the overall height distribution while setting up the broader question of whether position is associated with height differences.\n\n\n\nHeight can shape a player’s role, reach, and style of play. In hockey, that can influence defensive coverage, puck battles, and how players match up against one another.\n\n\n\nUse the navigation above to move between the main sections:\n\nAnalysis for the charts and comparison visuals\nModel for the regression-style model, covariates, outcomes, and confidence intervals\nData and Methods for the dataset description and summary table\nConclusion for the final takeaway"
+  },
+  {
+    "objectID": "model.html",
+    "href": "model.html",
+    "title": "Model",
+    "section": "",
+    "text": "This project asks a predictive question: how much of the variation in NHL player height can be explained by position, body size, draft history, and performance-related variables? The analysis uses a multivariable model built from thousands of player records and more than 10 covariates."
+  },
+  {
+    "objectID": "model.html#predictive-question",
+    "href": "model.html#predictive-question",
+    "title": "Model",
+    "section": "",
+    "text": "This project asks a predictive question: how much of the variation in NHL player height can be explained by position, body size, draft history, and performance-related variables? The analysis uses a multivariable model built from thousands of player records and more than 10 covariates."
+  },
+  {
+    "objectID": "model.html#model-specification",
+    "href": "model.html#model-specification",
+    "title": "Model",
+    "section": "Model specification",
+    "text": "Model specification\nWe fit an ordinary least squares regression model with height as the outcome:\n\\[\n\\text{Height}_i = \\beta_0 + \\beta_1(\\text{Defense}_i) + \\beta_2(\\text{WeightKg}_i) + \\beta_3(\\text{Drafted}_i) + \\beta_4(\\text{DraftRound}_i) + \\beta_5(\\text{DraftOverall}_i) + \\beta_6(\\text{Goals}_i) + \\beta_7(\\text{Assists}_i) + \\beta_8(\\text{GamesPlayed}_i) + \\beta_9(\\text{Points}_i) + \\beta_{10}(\\text{PIM}_i) + \\beta_{11}(\\text{PPG}_i) + \\beta_{12}(\\text{Age}_i) + \\varepsilon_i\n\\]\n\nCovariates\n\nPosition-group indicator for Defense\nWeight in kilograms\nDraft status, draft round, and draft overall pick\nGoals, assists, games played, points, penalty minutes, and points per game\nAge in years\n\n\n\nOutcome\n\nPlayer height in centimeters\n\n\n\nInterpretation\n\n\\(\\beta_0\\) is the baseline height for the reference case\n\\(\\beta_1\\) captures the height difference associated with being a defenseman relative to the reference category\nthe remaining coefficients describe how height changes with each additional covariate, holding the others fixed"
+  },
+  {
+    "objectID": "model.html#estimated-model-results",
+    "href": "model.html#estimated-model-results",
+    "title": "Model",
+    "section": "Estimated model results",
+    "text": "Estimated model results\nThe model uses 4,997 player observations and 12 covariates. It explains about 53% of the variation in height, suggesting that body size and career variables are meaningfully associated with player height.\n\n\n\n\n\n\n\n\n\nTerm\nEstimate\n95% CI\nInterpretation\n\n\n\n\nBaseline / intercept\n138.1 cm\n136.5 to 139.7\nBaseline height for the reference case\n\n\nDefense indicator\n+0.99 cm\n+0.76 to +1.22\nDefensemen are about 1.0 cm taller than the reference group after adjusting for the other covariates\n\n\nWeight (kg)\n+0.52 cm per kg\n+0.50 to +0.53\nHeavier players tend to be taller\n\n\nDrafted\n+1.85 cm\n+1.10 to +2.60\nDrafted players are taller on average in this model\n\n\nAge\n-0.01 cm per year\n-0.02 to +0.00\nOlder players are slightly shorter on average, though the effect is small\n\n\n\nThe table reports 95% confidence intervals for each estimate, giving a sense of the range of plausible values around the fitted effects."
+  },
+  {
+    "objectID": "model.html#what-this-means",
+    "href": "model.html#what-this-means",
+    "title": "Model",
+    "section": "What this means",
+    "text": "What this means\nThis is a richer statistical model than a simple position comparison because it uses many observed player characteristics at once. It is useful for prediction and for understanding which factors are most strongly associated with height after adjusting for the others."
   }
 ]
